@@ -1,0 +1,9 @@
+```txt
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+sqlcipher3
+python-multipart
+alembic
+```
